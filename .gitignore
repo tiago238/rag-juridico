@@ -1,0 +1,68 @@
+# Variáveis de ambiente sensíveis
+.env
+.env.local
+.env.*.local
+
+# Chaves de API
+*.key
+*.pem
+GOOGLE_API_KEY
+
+# Banco de dados local
+db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambiente virtual
+.venv/
+venv/
+ENV/
+env/
+.virtualenv
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Dependências instaladas
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Logs
+*.log
+logs/
+
+# Dados sensíveis (PDFs, modelos, etc.)
+dados/
+modelos/
+outputs/
+
+# Cache de modelos HuggingFace
+~/.cache/huggingface/
+
+# Arquivos temporários
+*.tmp
+.cache/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
